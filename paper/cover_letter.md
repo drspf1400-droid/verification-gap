@@ -39,9 +39,11 @@ archived at https://doi.org/10.5281/zenodo.25415473, and every table and
 figure can be regenerated from the released CSV files.
 The study involves no human subjects and no production systems.
 
-The manuscript is original, has not been published previously, and is not
-under consideration for publication elsewhere. The author has approved the
-manuscript and declares no competing interests.
+The manuscript is original, has not been published in a peer-reviewed journal,
+and is not under consideration for publication elsewhere. A preprint of the
+manuscript and the artifact are publicly archived at
+https://doi.org/10.5281/zenodo.25415473. The author approves the manuscript and
+declares no competing interests.
 
 Sincerely,
 
