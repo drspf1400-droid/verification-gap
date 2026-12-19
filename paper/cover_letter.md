@@ -34,8 +34,9 @@ The study combines a 100-case test suite with 40 configuration files sampled
 from public repositories at pinned commits, and separates the soundness of the
 verification strategy from the prevalence of the deployment condition that
 triggers it. The corpus, harness, verifiers, and reference implementation are
-publicly available at https://github.com/drspf1400-droid/verification-gap,
-and every table and figure can be regenerated from the released CSV files.
+publicly available at https://github.com/drspf1400-droid/verification-gap and
+archived at https://doi.org/10.5281/zenodo.25415473, and every table and
+figure can be regenerated from the released CSV files.
 The study involves no human subjects and no production systems.
 
 The manuscript is original, has not been published previously, and is not

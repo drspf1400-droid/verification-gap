@@ -1,6 +1,7 @@
 # The Verification Gap
 
 Repository: https://github.com/drspf1400-droid/verification-gap
+Archived artifact: https://doi.org/10.5281/zenodo.25415473
 
 A reproducible experiment measuring whether post-remediation **verification**
 in a policy-governed hardening pipeline actually confirms that the *effective*
@@ -167,3 +168,11 @@ the result does not depend on the host's `/etc`.
 ## Licence
 
 Released under the MIT License; see `LICENSE`.
+
+## Citation
+
+If you use this artifact, please cite it using `CITATION.cff` or the archived
+Zenodo record. The Concept DOI is the canonical always-latest pointer:
+
+- Concept DOI: https://doi.org/10.5281/zenodo.25415473
+- Version v1.0.1 DOI: https://doi.org/10.5281/zenodo.25415474

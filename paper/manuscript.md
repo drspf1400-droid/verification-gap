@@ -391,7 +391,7 @@ An effective-state check removes the gap at a cost of milliseconds, and a guarde
 
 ## Data and Code Availability
 
-The corpus generator, harness, verifiers, guarded implementation, analysis scripts, raw results, and the second-target experiment are publicly available at https://github.com/drspf1400-droid/verification-gap. The released artifact will be archived with a persistent DOI upon acceptance. The real-world sample is included as a manifest with repository, path, and commit for each file, together with a fetch script, so that the sample can be regenerated or extended. The artifact reproduces every table and figure in this paper from the released CSV files.
+The corpus generator, harness, verifiers, guarded implementation, analysis scripts, raw results, and the second-target experiment are publicly available at https://github.com/drspf1400-droid/verification-gap and archived at https://doi.org/10.5281/zenodo.25415473. The real-world sample is included as a manifest with repository, path, and commit for each file, together with a fetch script, so that the sample can be regenerated or extended. The artifact reproduces every table and figure in this paper from the released CSV files.
 
 ## Ethics Statement
 
