@@ -1,0 +1,11 @@
+{
+  "bytes": 3579,
+  "commit": "bf32992f502103e884009aa986a7f2a5d1ab4bcc",
+  "group": "D",
+  "has_include": false,
+  "has_match": false,
+  "kind": "real_world",
+  "path": "sshd_config",
+  "repo": "fisabiliyusri/Mantap",
+  "url": "https://github.com/fisabiliyusri/Mantap/blob/bf32992f502103e884009aa986a7f2a5d1ab4bcc/sshd_config"
+}

@@ -1,0 +1,11 @@
+{
+  "bytes": 590,
+  "commit": "dd70e594f7720a0f714a63372db0c252abc2c7b7",
+  "group": "D",
+  "has_include": false,
+  "has_match": true,
+  "kind": "real_world",
+  "path": "sshd_config",
+  "repo": "mgoltzsche/podman-static",
+  "url": "https://github.com/mgoltzsche/podman-static/blob/dd70e594f7720a0f714a63372db0c252abc2c7b7/sshd_config"
+}

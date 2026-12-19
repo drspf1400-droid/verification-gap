@@ -1,0 +1,11 @@
+{
+  "bytes": 302,
+  "commit": "05fad5bbd5e7ba38d50971a7dc461852c81ca216",
+  "group": "D",
+  "has_include": false,
+  "has_match": false,
+  "kind": "real_world",
+  "path": "docker/e2e-ssh/sshd_config",
+  "repo": "ghantoos/lshell",
+  "url": "https://github.com/ghantoos/lshell/blob/05fad5bbd5e7ba38d50971a7dc461852c81ca216/docker/e2e-ssh/sshd_config"
+}

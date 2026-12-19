@@ -1,0 +1,11 @@
+{
+  "bytes": 3176,
+  "commit": "4db8ceec649e955823c08053198695e0fba552ed",
+  "group": "D",
+  "has_include": false,
+  "has_match": false,
+  "kind": "real_world",
+  "path": "recipes-connectivity/openssh/files/sshd_config",
+  "repo": "jumpnow/meta-rpi",
+  "url": "https://github.com/jumpnow/meta-rpi/blob/4db8ceec649e955823c08053198695e0fba552ed/recipes-connectivity/openssh/files/sshd_config"
+}

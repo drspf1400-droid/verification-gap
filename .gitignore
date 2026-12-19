@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+corpus_out/
+corpus2/
+# Third-party configuration files are not redistributed; see corpus_real/README.md
+corpus_real/*/sshd_config
+# Internal working notes (not part of the public artifact)
+paper/outline.md
+paper/SUBMISSION_CHECKLIST.md

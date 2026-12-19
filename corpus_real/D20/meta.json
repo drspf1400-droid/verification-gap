@@ -1,0 +1,11 @@
+{
+  "bytes": 8800,
+  "commit": "4a2f6dcc7114a5a5908e7a99a418a5caae6ee1bf",
+  "group": "D",
+  "has_include": true,
+  "has_match": false,
+  "kind": "real_world",
+  "path": "conf/sshd_config",
+  "repo": "vaamonde/ubuntu-2404",
+  "url": "https://github.com/vaamonde/ubuntu-2404/blob/4a2f6dcc7114a5a5908e7a99a418a5caae6ee1bf/conf/sshd_config"
+}

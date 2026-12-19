@@ -1,0 +1,11 @@
+{
+  "bytes": 3630,
+  "commit": "ccb7a66ddd4e1594a1995f93e89383cede5fcb01",
+  "group": "D",
+  "has_include": false,
+  "has_match": false,
+  "kind": "real_world",
+  "path": "mod/siepon_a/SOURCE/etc/ssh/sshd_config",
+  "repo": "YuukiJapanTech/CA8271x",
+  "url": "https://github.com/YuukiJapanTech/CA8271x/blob/ccb7a66ddd4e1594a1995f93e89383cede5fcb01/mod/siepon_a/SOURCE/etc/ssh/sshd_config"
+}

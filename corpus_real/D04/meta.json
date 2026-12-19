@@ -1,0 +1,11 @@
+{
+  "bytes": 437,
+  "commit": "12e41f4b93a7e5f3c61a859428c32137440037b2",
+  "group": "D",
+  "has_include": false,
+  "has_match": false,
+  "kind": "real_world",
+  "path": "sshd_config",
+  "repo": "Azure/ipam",
+  "url": "https://github.com/Azure/ipam/blob/12e41f4b93a7e5f3c61a859428c32137440037b2/sshd_config"
+}

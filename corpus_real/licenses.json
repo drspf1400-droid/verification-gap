@@ -1,0 +1,197 @@
+{
+  "0xjohnnydev/cryptsn0w": {
+    "status": "no-license-file"
+  },
+  "Azure/ipam": {
+    "name": "MIT License",
+    "path": "LICENSE",
+    "spdx": "MIT",
+    "status": "ok"
+  },
+  "CarterPerez-dev/Cybersecurity-Projects": {
+    "name": "GNU Affero General Public License v3.0",
+    "path": "LICENSE",
+    "spdx": "AGPL-3.0",
+    "status": "ok"
+  },
+  "Fluent-networks/tailscale-mikrotik": {
+    "name": "BSD 3-Clause \"New\" or \"Revised\" License",
+    "path": "LICENSE",
+    "spdx": "BSD-3-Clause",
+    "status": "ok"
+  },
+  "Lanye-z/MHI2Q-CarPlay-MMI-Mirror": {
+    "name": "MIT License",
+    "path": "LICENSE",
+    "spdx": "MIT",
+    "status": "ok"
+  },
+  "OpenCCU/OpenCCU": {
+    "name": "Apache License 2.0",
+    "path": "LICENSE",
+    "spdx": "Apache-2.0",
+    "status": "ok"
+  },
+  "Ravinou/borgwarehouse": {
+    "name": "GNU Affero General Public License v3.0",
+    "path": "LICENSE",
+    "spdx": "AGPL-3.0",
+    "status": "ok"
+  },
+  "YuukiJapanTech/CA8271x": {
+    "name": "GNU General Public License v3.0",
+    "path": "LICENSE",
+    "spdx": "GPL-3.0",
+    "status": "ok"
+  },
+  "ZingerLittleBee/Heeler": {
+    "name": "Apache License 2.0",
+    "path": "LICENSE",
+    "spdx": "Apache-2.0",
+    "status": "ok"
+  },
+  "apache/mina-sshd": {
+    "name": "Apache License 2.0",
+    "path": "LICENSE.txt",
+    "spdx": "Apache-2.0",
+    "status": "ok"
+  },
+  "cider-security-research/cicd-goat": {
+    "name": "Apache License 2.0",
+    "path": "LICENSE",
+    "spdx": "Apache-2.0",
+    "status": "ok"
+  },
+  "coreemu/core": {
+    "name": "BSD 2-Clause \"Simplified\" License",
+    "path": "LICENSE",
+    "spdx": "BSD-2-Clause",
+    "status": "ok"
+  },
+  "databasus/databasus": {
+    "name": "Apache License 2.0",
+    "path": "LICENSE",
+    "spdx": "Apache-2.0",
+    "status": "ok"
+  },
+  "drduh/config": {
+    "name": "MIT License",
+    "path": "LICENSE",
+    "spdx": "MIT",
+    "status": "ok"
+  },
+  "err4o4/spotify-car-thing-reverse-engineering": {
+    "status": "no-license-file"
+  },
+  "fisabiliyusri/Mantap": {
+    "status": "no-license-file"
+  },
+  "freedomofpress/securedrop": {
+    "name": "Other",
+    "path": "LICENSE",
+    "spdx": "NOASSERTION",
+    "status": "ok"
+  },
+  "ghantoos/lshell": {
+    "name": "GNU General Public License v3.0",
+    "path": "COPYING",
+    "spdx": "GPL-3.0",
+    "status": "ok"
+  },
+  "ibigbug/clash-rs": {
+    "name": "Apache License 2.0",
+    "path": "LICENSE",
+    "spdx": "Apache-2.0",
+    "status": "ok"
+  },
+  "januda-ui/DRAGON-VPS-MANAGER": {
+    "name": "GNU General Public License v3.0",
+    "path": "LICENSE",
+    "spdx": "GPL-3.0",
+    "status": "ok"
+  },
+  "jkarlosb/git-server-docker": {
+    "status": "no-license-file"
+  },
+  "jumpnow/meta-rpi": {
+    "name": "MIT License",
+    "path": "LICENSE",
+    "spdx": "MIT",
+    "status": "ok"
+  },
+  "k4yt3x/sshd_config": {
+    "name": "GNU General Public License v3.0",
+    "path": "LICENSE",
+    "spdx": "GPL-3.0",
+    "status": "ok"
+  },
+  "kubernetes/minikube": {
+    "name": "Apache License 2.0",
+    "path": "LICENSE",
+    "spdx": "Apache-2.0",
+    "status": "ok"
+  },
+  "lythka/hao-patcher": {
+    "name": "MIT License",
+    "path": "LICENSE",
+    "spdx": "MIT",
+    "status": "ok"
+  },
+  "mgoltzsche/podman-static": {
+    "name": "Apache License 2.0",
+    "path": "LICENSE",
+    "spdx": "Apache-2.0",
+    "status": "ok"
+  },
+  "microsoft/XStudio": {
+    "name": "MIT License",
+    "path": "LICENSE",
+    "spdx": "MIT",
+    "status": "ok"
+  },
+  "norma-core/norma-core": {
+    "name": "MIT License",
+    "path": "LICENSE",
+    "spdx": "MIT",
+    "status": "ok"
+  },
+  "open-quantum-safe/oqs-demos": {
+    "status": "no-license-file"
+  },
+  "pry0cc/axiom": {
+    "name": "MIT License",
+    "path": "LICENSE",
+    "spdx": "MIT",
+    "status": "ok"
+  },
+  "rome-os/rome": {
+    "name": "MIT License",
+    "path": "LICENSE",
+    "spdx": "MIT",
+    "status": "ok"
+  },
+  "timothywarner/az104": {
+    "name": "MIT License",
+    "path": "LICENSE",
+    "spdx": "MIT",
+    "status": "ok"
+  },
+  "tinyclub/cloud-lab": {
+    "name": "Other",
+    "path": "COPYING",
+    "spdx": "NOASSERTION",
+    "status": "ok"
+  },
+  "utkuozdemir/pv-migrate": {
+    "name": "Apache License 2.0",
+    "path": "LICENSE",
+    "spdx": "Apache-2.0",
+    "status": "ok"
+  },
+  "vaamonde/ubuntu-2404": {
+    "name": "MIT License",
+    "path": "LICENSE",
+    "spdx": "MIT",
+    "status": "ok"
+  }
+}

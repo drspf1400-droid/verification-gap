@@ -1,0 +1,11 @@
+{
+  "bytes": 1269,
+  "commit": "6ec266268d883d06ffb884af3a253894afb85326",
+  "group": "D",
+  "has_include": false,
+  "has_match": false,
+  "kind": "real_world",
+  "path": "sshd_config",
+  "repo": "drduh/config",
+  "url": "https://github.com/drduh/config/blob/6ec266268d883d06ffb884af3a253894afb85326/sshd_config"
+}

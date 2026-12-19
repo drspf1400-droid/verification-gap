@@ -1,0 +1,11 @@
+{
+  "bytes": 3376,
+  "commit": "66f4cf47cf3827a864c6fb79b288122ddef845f3",
+  "group": "D",
+  "has_include": false,
+  "has_match": false,
+  "kind": "real_world",
+  "path": "deploy/iso/minikube-iso/board/minikube/aarch64/rootfs-overlay/etc/ssh/sshd_config",
+  "repo": "kubernetes/minikube",
+  "url": "https://github.com/kubernetes/minikube/blob/66f4cf47cf3827a864c6fb79b288122ddef845f3/deploy/iso/minikube-iso/board/minikube/aarch64/rootfs-overlay/etc/ssh/sshd_config"
+}

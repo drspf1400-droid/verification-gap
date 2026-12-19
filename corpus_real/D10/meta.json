@@ -1,0 +1,11 @@
+{
+  "bytes": 246,
+  "commit": "dde50c388e6e87c9dc7d1c97c12ddd36e74bc3fc",
+  "group": "D",
+  "has_include": false,
+  "has_match": false,
+  "kind": "real_world",
+  "path": "tools/gg-recovery/src/access/sshd_config",
+  "repo": "lythka/hao-patcher",
+  "url": "https://github.com/lythka/hao-patcher/blob/dde50c388e6e87c9dc7d1c97c12ddd36e74bc3fc/tools/gg-recovery/src/access/sshd_config"
+}

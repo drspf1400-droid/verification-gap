@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" font-family="DejaVu Sans, Arial, sans-serif">
+<rect width="960" height="420" fill="white"/>
+<text x="250" y="36" font-size="18" font-weight="bold">Effective configuration unchanged after naive remediation, by failure class</text>
+<text x="238" y="90" font-size="14" text-anchor="end">Include precedence</text>
+<rect x="250" y="70" width="650" height="30" fill="#eceff1"/>
+<rect x="250" y="70" width="650.0" height="30" fill="#2f6fb3"/>
+<text x="910.0" y="90" font-size="14">26/28</text>
+<text x="238" y="134" font-size="14" text-anchor="end">Match shadowing</text>
+<rect x="250" y="114" width="650" height="30" fill="#eceff1"/>
+<rect x="250" y="114" width="275.0" height="30" fill="#2f6fb3"/>
+<text x="535.0" y="134" font-size="14">11/13</text>
+<text x="238" y="178" font-size="14" text-anchor="end">Duplicate directives</text>
+<rect x="250" y="158" width="650" height="30" fill="#eceff1"/>
+<rect x="250" y="158" width="1" height="30" fill="#2f6fb3"/>
+<text x="260.0" y="178" font-size="14">0/13</text>
+<text x="238" y="222" font-size="14" text-anchor="end">Formatting</text>
+<rect x="250" y="202" width="650" height="30" fill="#eceff1"/>
+<rect x="250" y="202" width="1" height="30" fill="#2f6fb3"/>
+<text x="260.0" y="222" font-size="14">0/17</text>
+<text x="238" y="266" font-size="14" text-anchor="end">Control (no trap)</text>
+<rect x="250" y="246" width="650" height="30" fill="#eceff1"/>
+<rect x="250" y="246" width="1" height="30" fill="#2f6fb3"/>
+<text x="260.0" y="266" font-size="14">0/29</text>
+<text x="238" y="310" font-size="14" text-anchor="end">Real-world sample</text>
+<rect x="250" y="290" width="650" height="30" fill="#eceff1"/>
+<rect x="250" y="290" width="1" height="30" fill="#2f6fb3"/>
+<text x="260.0" y="310" font-size="14">0/37</text>
+<line x1="250" y1="64" x2="250" y2="334" stroke="#90a4ae"/>
+</svg>

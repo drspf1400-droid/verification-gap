@@ -1,0 +1,11 @@
+{
+  "bytes": 3162,
+  "commit": "f0dd5ea5fbbf777823937d80b9fc5186226415fa",
+  "group": "D",
+  "has_include": false,
+  "has_match": false,
+  "kind": "real_world",
+  "path": "sshd_config",
+  "repo": "Fluent-networks/tailscale-mikrotik",
+  "url": "https://github.com/Fluent-networks/tailscale-mikrotik/blob/f0dd5ea5fbbf777823937d80b9fc5186226415fa/sshd_config"
+}

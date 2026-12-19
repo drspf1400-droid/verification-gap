@@ -1,0 +1,11 @@
+{
+  "bytes": 3284,
+  "commit": "025d636ce49fc4534d66e2832ad09e2ff89944a1",
+  "group": "D",
+  "has_include": true,
+  "has_match": false,
+  "kind": "real_world",
+  "path": "tools/system/etc/ssh/sshd_config",
+  "repo": "tinyclub/cloud-lab",
+  "url": "https://github.com/tinyclub/cloud-lab/blob/025d636ce49fc4534d66e2832ad09e2ff89944a1/tools/system/etc/ssh/sshd_config"
+}

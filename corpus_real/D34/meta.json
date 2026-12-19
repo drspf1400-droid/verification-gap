@@ -1,0 +1,11 @@
+{
+  "bytes": 3455,
+  "commit": "3054e0cdfb86754e03b4ca2809dad3f4196009dc",
+  "group": "D",
+  "has_include": false,
+  "has_match": false,
+  "kind": "real_world",
+  "path": "clash-bin/tests/data/config/ssh/ssh_host_keys/sshd_config",
+  "repo": "ibigbug/clash-rs",
+  "url": "https://github.com/ibigbug/clash-rs/blob/3054e0cdfb86754e03b4ca2809dad3f4196009dc/clash-bin/tests/data/config/ssh/ssh_host_keys/sshd_config"
+}

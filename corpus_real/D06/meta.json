@@ -1,0 +1,11 @@
+{
+  "bytes": 283,
+  "commit": "230734ad4a00fbaf5eb4bac9b8ff4ca3146c71e7",
+  "group": "D",
+  "has_include": false,
+  "has_match": false,
+  "kind": "real_world",
+  "path": "sshd_config",
+  "repo": "rome-os/rome",
+  "url": "https://github.com/rome-os/rome/blob/230734ad4a00fbaf5eb4bac9b8ff4ca3146c71e7/sshd_config"
+}

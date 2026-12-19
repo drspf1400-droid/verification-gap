@@ -1,0 +1,11 @@
+{
+  "bytes": 3382,
+  "commit": "27ee6a22d1292610f2f38ce3612a8386f414de78",
+  "group": "D",
+  "has_include": true,
+  "has_match": false,
+  "kind": "real_world",
+  "path": "buildroot-external/overlay/base/etc/ssh/sshd_config",
+  "repo": "OpenCCU/OpenCCU",
+  "url": "https://github.com/OpenCCU/OpenCCU/blob/27ee6a22d1292610f2f38ce3612a8386f414de78/buildroot-external/overlay/base/etc/ssh/sshd_config"
+}

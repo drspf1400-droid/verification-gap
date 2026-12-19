@@ -1,0 +1,11 @@
+{
+  "bytes": 648,
+  "commit": "a5cff7f99e02a2acf629e19c307926c62c818fd6",
+  "group": "D",
+  "has_include": false,
+  "has_match": false,
+  "kind": "real_world",
+  "path": "daemon/core/services/defaults/utilservices/templates/etc/ssh/sshd_config",
+  "repo": "coreemu/core",
+  "url": "https://github.com/coreemu/core/blob/a5cff7f99e02a2acf629e19c307926c62c818fd6/daemon/core/services/defaults/utilservices/templates/etc/ssh/sshd_config"
+}

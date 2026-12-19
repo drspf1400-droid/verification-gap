@@ -1,0 +1,11 @@
+{
+  "bytes": 371,
+  "commit": "19b0977d48f964a08aab8116298d24b717ad02fa",
+  "group": "D",
+  "has_include": false,
+  "has_match": false,
+  "kind": "real_world",
+  "path": "sshd-core/src/test/resources/org/apache/sshd/client/opensshcerts/docker/sshd_config",
+  "repo": "apache/mina-sshd",
+  "url": "https://github.com/apache/mina-sshd/blob/19b0977d48f964a08aab8116298d24b717ad02fa/sshd-core/src/test/resources/org/apache/sshd/client/opensshcerts/docker/sshd_config"
+}

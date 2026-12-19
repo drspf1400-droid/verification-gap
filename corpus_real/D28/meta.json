@@ -1,0 +1,11 @@
+{
+  "bytes": 550,
+  "commit": "5fcb8403232b5fde10e1d7cbeb72b42450f1874d",
+  "group": "D",
+  "has_include": false,
+  "has_match": false,
+  "kind": "real_world",
+  "path": "Install/sshd_config",
+  "repo": "januda-ui/DRAGON-VPS-MANAGER",
+  "url": "https://github.com/januda-ui/DRAGON-VPS-MANAGER/blob/5fcb8403232b5fde10e1d7cbeb72b42450f1874d/Install/sshd_config"
+}

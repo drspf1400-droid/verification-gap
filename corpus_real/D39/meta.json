@@ -1,0 +1,11 @@
+{
+  "bytes": 1490,
+  "commit": "2e3f585bffe2a579dac20d19e168e5f422adc61b",
+  "group": "D",
+  "has_include": false,
+  "has_match": false,
+  "kind": "real_world",
+  "path": "install_files/ansible-base/roles/restrict-direct-access/templates/sshd_config",
+  "repo": "freedomofpress/securedrop",
+  "url": "https://github.com/freedomofpress/securedrop/blob/2e3f585bffe2a579dac20d19e168e5f422adc61b/install_files/ansible-base/roles/restrict-direct-access/templates/sshd_config"
+}

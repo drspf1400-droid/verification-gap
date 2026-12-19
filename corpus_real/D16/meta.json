@@ -1,0 +1,11 @@
+{
+  "bytes": 373,
+  "commit": "dd635116cb627075dcef37b14faf2266fcc41bf3",
+  "group": "D",
+  "has_include": false,
+  "has_match": false,
+  "kind": "real_world",
+  "path": "Dopamine-CryptexBootstrap/CryptexBootstrap/stage_sshd_config",
+  "repo": "0xjohnnydev/cryptsn0w",
+  "url": "https://github.com/0xjohnnydev/cryptsn0w/blob/dd635116cb627075dcef37b14faf2266fcc41bf3/Dopamine-CryptexBootstrap/CryptexBootstrap/stage_sshd_config"
+}

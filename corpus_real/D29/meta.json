@@ -1,0 +1,11 @@
+{
+  "bytes": 515,
+  "commit": "265a64240fb33b1f7ca19c6a334b8f28a00da70a",
+  "group": "D",
+  "has_include": false,
+  "has_match": false,
+  "kind": "real_world",
+  "path": "scripts/fixtures/linux-host/sshd_config",
+  "repo": "ZingerLittleBee/Heeler",
+  "url": "https://github.com/ZingerLittleBee/Heeler/blob/265a64240fb33b1f7ca19c6a334b8f28a00da70a/scripts/fixtures/linux-host/sshd_config"
+}

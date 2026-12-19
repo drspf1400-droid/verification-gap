@@ -1,0 +1,11 @@
+{
+  "bytes": 3950,
+  "commit": "72f69a5d6b8e719d0c8120f076097a27100ed366",
+  "group": "D",
+  "has_include": false,
+  "has_match": false,
+  "kind": "real_world",
+  "path": "sshd_config",
+  "repo": "jkarlosb/git-server-docker",
+  "url": "https://github.com/jkarlosb/git-server-docker/blob/72f69a5d6b8e719d0c8120f076097a27100ed366/sshd_config"
+}

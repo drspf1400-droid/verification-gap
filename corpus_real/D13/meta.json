@@ -1,0 +1,11 @@
+{
+  "bytes": 309,
+  "commit": "f34a6c17ac84bca8cb515e979d7080bc8851e565",
+  "group": "D",
+  "has_include": false,
+  "has_match": false,
+  "kind": "real_world",
+  "path": "PROJECTS/beginner/linux-cis-hardening-auditor/testdata/fixtures_fail/etc/ssh/sshd_config",
+  "repo": "CarterPerez-dev/Cybersecurity-Projects",
+  "url": "https://github.com/CarterPerez-dev/Cybersecurity-Projects/blob/f34a6c17ac84bca8cb515e979d7080bc8851e565/PROJECTS/beginner/linux-cis-hardening-auditor/testdata/fixtures_fail/etc/ssh/sshd_config"
+}

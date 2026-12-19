@@ -1,0 +1,11 @@
+{
+  "bytes": 322,
+  "commit": "2b3629239284dbd9fc77c70ea66161f7cb5c44fa",
+  "group": "D",
+  "has_include": false,
+  "has_match": false,
+  "kind": "real_world",
+  "path": "center/deploy_startup/sshd_config",
+  "repo": "microsoft/XStudio",
+  "url": "https://github.com/microsoft/XStudio/blob/2b3629239284dbd9fc77c70ea66161f7cb5c44fa/center/deploy_startup/sshd_config"
+}

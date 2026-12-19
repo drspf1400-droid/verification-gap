@@ -1,0 +1,11 @@
+{
+  "bytes": 3101,
+  "commit": "d3182deeedddcbfe647a93111d81df994aa1fb6d",
+  "group": "D",
+  "has_include": false,
+  "has_match": false,
+  "kind": "real_world",
+  "path": "superbird/config_buildroot/rootfs_overlay/etc/ssh/sshd_config",
+  "repo": "err4o4/spotify-car-thing-reverse-engineering",
+  "url": "https://github.com/err4o4/spotify-car-thing-reverse-engineering/blob/d3182deeedddcbfe647a93111d81df994aa1fb6d/superbird/config_buildroot/rootfs_overlay/etc/ssh/sshd_config"
+}

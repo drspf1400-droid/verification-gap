@@ -1,0 +1,11 @@
+{
+  "bytes": 334,
+  "commit": "5f440153d0c835b8ba9f38353287e7ef1df65259",
+  "group": "D",
+  "has_include": false,
+  "has_match": false,
+  "kind": "real_world",
+  "path": "old-stuff/AKS/azure-vote/sshd_config",
+  "repo": "timothywarner/az104",
+  "url": "https://github.com/timothywarner/az104/blob/5f440153d0c835b8ba9f38353287e7ef1df65259/old-stuff/AKS/azure-vote/sshd_config"
+}

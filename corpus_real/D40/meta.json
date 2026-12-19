@@ -1,0 +1,11 @@
+{
+  "bytes": 260,
+  "commit": "dcf298de492b090660663f4de2a4362ad9d9e111",
+  "group": "D",
+  "has_include": false,
+  "has_match": false,
+  "kind": "real_world",
+  "path": "backend/internal/lib/testcontainers/testdata/sftp/sshd_config",
+  "repo": "databasus/databasus",
+  "url": "https://github.com/databasus/databasus/blob/dcf298de492b090660663f4de2a4362ad9d9e111/backend/internal/lib/testcontainers/testdata/sftp/sshd_config"
+}
